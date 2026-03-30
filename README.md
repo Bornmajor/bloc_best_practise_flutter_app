@@ -101,19 +101,19 @@ Place them in the respective platform folders.
 * All logic and state transitions are handled via BLoC.
 
 ## 📂 Folder Highlights
-blocs/
+<b>blocs/</b>
 
 Contains AppBloc, authentication events, and states.
 
-repository/
+<b>repository/</b>
 
 Handles Firebase communication and abstracts data logic.
 
-core/
+<b>core/</b>
 
 Shared widgets and utilities (e.g., form fields, buttons).
 
-presentations/
+<b>presentations/</b>
 
 UI screens for login, registration, and home.
 
